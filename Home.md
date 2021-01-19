@@ -4,4 +4,4 @@ For instructions on how to install the project in your local machine refer to th
 
 For more details about the proposed method refer to the [Method](https://github.com/BiodataAnalysisGroup/UMIc/wiki/Method) page.
 
-For more information about the inputs and outputs of the project refer to [Running the project](https://github.com/BiodataAnalysisGroup/UMIc/wiki/Running-the-project).
+For more information about the inputs and outputs of the project refer to [Running the project](https://github.com/BiodataAnalysisGroup/UMIc/wiki/Running-the-project) page.
