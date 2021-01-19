@@ -27,7 +27,7 @@ AB33ADFBBDBBGAEGGGGFGGHHHHF55FEEGHHHHGHHB3AGHGGEGGFHGAGHHHGFGHHHGAFEEFCGHHHHHHGH
 The library preparation step of the input files must be genarated using the same protocol and fulfil the same input parameters described above.
 
 ### Running the project
-In order to run the project, set the [R](https://github.com/BiodataAnalysisGroup/UMIc/tree/master/R) folder as the working directory and then use the following command:
+In order to run the project, set the [R](https://github.com/BiodataAnalysisGroup/UMIc/tree/master/R) folder as your working directory, set the parameters input parameters in the main script ```UMIsProject.R``` and then use the following command:
 ```
 source("UMIsProject.R")
 ```
